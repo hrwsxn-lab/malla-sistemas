@@ -78,13 +78,12 @@ const cursosData = {
   fis: ["c1ss", "crt2", "inac"],
 
   // CICLO 10
+  hdpt: ["itd"],
   sec: ["rcd1"],
-  ntt: ["itd"],
   inec: ["sie"],
   fpe: ["hce"],
   etp: ["fis"],
   tis: ["fis"],
-  deso: ["adsi"],
   ebe: ["ing4"]
 };
 
