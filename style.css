@@ -71,6 +71,7 @@ body {
 
 .curso.aprobado {
   background: var(--aprobado);
+  color: #1e1b2e;
   font-weight: 600;
 }
 
