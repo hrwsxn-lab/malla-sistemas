@@ -79,7 +79,7 @@ body {
 .curso.bloqueado {
   background: var(--bloqueado);
   cursor: not-allowed;
-  opacity: 0.6;
+  opacity: 0.75;
 }
 
 .curso.desbloqueado {
